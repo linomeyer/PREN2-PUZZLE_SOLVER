@@ -1,0 +1,44 @@
+{
+  "calibration_date": "2025-12-05T14:07:39.826159",
+  "image_shape": [
+    2592,
+    4608
+  ],
+  "barrel_distortion": {
+    "k1": -4.096676996877603e-08,
+    "k2": 2.2406650876931265e-07,
+    "k3": -3.8372744930659805e-07,
+    "fx": 4608.0,
+    "fy": 4608.0,
+    "cx": 2304.0,
+    "cy": 1296.0,
+    "image_size": [
+      4608,
+      2592
+    ]
+  },
+  "perspective": {
+    "enabled": false,
+    "transform_matrix": null
+  },
+  "vignette": {
+    "strength": 0.2,
+    "enabled": true,
+    "center": [
+      2304.0,
+      1296.0
+    ],
+    "radius": 2304.0
+  },
+  "chromatic_aberration": {
+    "enabled": false,
+    "r_offset": [
+      0,
+      0
+    ],
+    "b_offset": [
+      0,
+      0
+    ]
+  }
+}
